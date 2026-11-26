@@ -1,8 +1,8 @@
 // ====== CONFIG ======
 // Supabase vide = mode démo (données stockées dans le navigateur seulement).
 const CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_URL: "https://ftrzyxrcnavuzmttvfcq.supabase.co",
+  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ0cnp5eHJjbmF2dXptdHR2ZmNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU3MTE5MDQsImV4cCI6MjExMTI4NzkwNH0.folRbeUuLwDrrWuPriPDgAY9dYywX4xu3TJUCKThXlk",
   // Texte affiché au moment du paiement : remplacez par vos coordonnées réelles.
   PAYMENT_INFO: "Virement à : [Votre nom] — IBAN / numéro de carte : [à remplacer]. Indiquez votre e-mail en référence."
 };
